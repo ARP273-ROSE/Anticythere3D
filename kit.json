@@ -20,7 +20,8 @@
   ],
   "assets": [
     "VERSION",
-    "README.md"
+    "README.md",
+    "racines_tls.crt"
   ],
   "requirements": "requirements.txt",
   "pip": [],
@@ -54,7 +55,9 @@
     "tests/test_confidentialite.py",
     "tests/test_kit.py",
     "tests/test_suites.py",
-    "tests/test_signature_maj.py"
+    "tests/test_signature_maj.py",
+    "tests/test_certificats.py",
+    "tests/test_maj_non_verifiee.py"
   ],
   "copies": [
     {
@@ -70,5 +73,6 @@
     }
   ],
   "cle_publique_maj": "kHjUuLfq9BPw5+cmaBXwqFGMR4J9Jq5r0wBQLybZN0s=",
-  "release_unique": true
+  "release_unique": true,
+  "racines_tls": "racines_tls.crt"
 }
